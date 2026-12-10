@@ -1,3 +1,6 @@
 qc
 candidate_EOPC_variants.vcf.gz
 phenotypes.tsv
+data_formatted
+samp_info
+assoc
